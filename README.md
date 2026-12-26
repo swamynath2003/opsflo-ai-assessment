@@ -135,3 +135,24 @@ The JSON files contain actual terminal responses from the live examples, copied 
 ## Safety and limitations
 
 This is a local technical assessment, not an industrial control system. Do not use its classifications or synthetic references for actual plant decisions. API responses vary, quota/network issues can occur, and validated schemas or source IDs cannot establish correctness. Do not publish API keys, `.venv/`, `data/`, or real maintenance logs. A reviewer should use their own authorized API key.
+
+
+## Local Network Access
+
+Both applications can also be accessed from devices
+on the same reachable local network.
+
+### Task 1
+    python -m streamlit run app.py --server.address 0.0.0.0 --server.port 8501
+
+### Task 4
+    python -m streamlit run rag_app.py --server.address 0.0.0.0 --server.port 8502
+
+Replace YOUR_IP with the host computer's local IPv4 address.
+
+- Task 1: http://YOUR_IP:8501
+- Task 4: http://YOUR_IP:8502
+
+The host computer must remain running, and network access
+must be permitted by its firewall. These applications
+are intended for trusted local-network demonstrations.
