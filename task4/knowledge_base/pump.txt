@@ -1,0 +1,4 @@
+Pump maintenance reference — synthetic training document, not an equipment manual.
+For a pump leak complaint, record the equipment ID, visible location of the leak, observed fluid if known, time of observation, and whether normal operation was affected. Do not identify a specific seal or component as the cause without an authorized inspection. Unusual sound, vibration, and reduced flow can also be reported using the same incident form.
+
+The pump incident register also stores the assigned supervisor, report status, and any subsequent findings supplied by qualified maintenance staff. A leak involving an unknown or potentially hazardous fluid is reported using the site emergency procedure. This reference contains no pump model specifications, pressure limits, disassembly instructions, or operating decisions.

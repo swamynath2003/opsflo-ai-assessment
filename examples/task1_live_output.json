@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "complaint": "The motor wiring is smoking and the machine has stopped",
+    "category": "Electrical",
+    "priority": "High",
+    "reason": "Smoke emitting from motor wiring and total machine outage indicate a critical electrical hazard.",
+    "created_at": "2026-12-25T05:45:41+00:00"
+  },
+  {
+    "id": 2,
+    "complaint": "The motor bearing is producing unusual noise and excessive vibration",
+    "category": "Mechanical",
+    "priority": "Medium",
+    "reason": "Reported unusual noise and vibration directly indicates potential bearing failure.",
+    "created_at": "2026-12-25T05:46:49+00:00"
+  },
+  {
+    "id": 3,
+    "complaint": "The temperature sensor is displaying incorrect readings but the machine is operating normally",
+    "category": "Sensor",
+    "priority": "Medium",
+    "reason": "The temperature sensor is providing inaccurate data while the machine functionality remains unaffected.",
+    "created_at": "2026-12-25T05:47:05+00:00"
+  },
+  {
+    "id": 4,
+    "complaint": "The machine is behaving strangely but no specific fault has been identified",
+    "category": "Unknown",
+    "priority": "Medium",
+    "reason": "The reported behavior is vague and lacks sufficient evidence to categorize or determine urgency",
+    "created_at": "2026-12-25T05:58:39+00:00"
+  },
+  {
+    "id": 5,
+    "complaint": "A routine motor inspection is requested. The equipment is operating normally without any reported faults",
+    "category": "Mechanical",
+    "priority": "Low",
+    "reason": "Routine inspection requested for equipment currently operating normally.",
+    "created_at": "2026-12-25T06:01:13+00:00"
+  }
+]

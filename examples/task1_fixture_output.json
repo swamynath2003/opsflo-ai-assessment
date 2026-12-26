@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "complaint": "The motor wiring is smoking and the line has stopped.",
+  "category": "Electrical",
+  "priority": "High",
+  "reason": "The complaint reports smoke from motor wiring and a stopped line.",
+  "created_at": "2026-12-25T04:57:42+00:00"
+}

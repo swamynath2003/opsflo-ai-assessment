@@ -1,0 +1,16 @@
+{
+  "question": "What should a motor temperature complaint record?",
+  "retrieved_chunks": [
+    {
+      "id": "motor.txt#2",
+      "source": "motor.txt",
+      "text": "under the site's approved procedures. For a motor temperature complaint, the reference log includes the observed temperature, measurement location, operating load if available, and whether a warning or shutdown occurred. The supervisor compares the observations with the approved manufacturer specifications. The reference does not specify allowable temperature, operating thresholds, lubrication intervals, or repair instructions. A burning smell, smoke, or damaged electrical components must be reported immediately through the site's emergency and maintenance reporting channels.",
+      "similarity": 0.9
+    }
+  ],
+  "supported": true,
+  "answer": "Record the observed temperature, measurement location, operating load if available, and whether a warning or shutdown occurred.",
+  "sources": [
+    "motor.txt#2"
+  ]
+}

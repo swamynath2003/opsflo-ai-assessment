@@ -1,0 +1,4 @@
+Sensor maintenance reference — synthetic training document, not an equipment manual.
+A sensor complaint should record the instrument tag, equipment identifier, observed reading, expected reading if known, and time of occurrence. Report whether readings are intermittent, frozen, missing, or inconsistent. Note any recent maintenance or process changes without assuming that these caused the fault. A maintenance supervisor reviews the report and assigns qualified personnel to investigate.
+
+Calibration records include the instrument tag, calibration date, technician, reference device identification, and recorded result. The approved instrument procedure determines acceptance criteria and intervals. A reading discrepancy alone does not establish that the sensor is faulty. Do not change settings or bypass alarms based on this training document. No model-specific settings, tolerances, or calibration steps are provided.

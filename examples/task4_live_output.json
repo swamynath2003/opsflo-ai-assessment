@@ -1,0 +1,113 @@
+[
+  {
+    "question": "What information should be recorded for a motor temperature complaint?",
+    "retrieved_chunks": [
+      {
+        "id": "motor.txt#2",
+        "source": "motor.txt",
+        "text": "under the site's approved procedures. For a motor temperature complaint, the reference log includes the observed temperature, measurement location, operating load if available, and whether a warning or shutdown occurred. The supervisor compares the observations with the approved manufacturer specifications. The reference does not specify allowable temperature, operating thresholds, lubrication intervals, or repair instructions. A burning smell, smoke, or damaged electrical components must be reported immediately through the site's emergency and maintenance reporting channels.",
+        "similarity": 0.818
+      },
+      {
+        "id": "motor.txt#1",
+        "source": "motor.txt",
+        "text": "Motor maintenance reference \u2014 synthetic training document, not an equipment manual. The motor inspection log records the equipment ID, observation time, reported symptom, operating status, and name of the reporting technician. Common observations include unusual vibration, excessive temperature, abnormal noise, and unexpected stoppage. These observations are not confirmed diagnoses. Report unusual vibration to the maintenance supervisor for assessment; only qualified technicians may inspect the equipment under the site's approved procedures. For a motor temperature complaint, the reference log includes the",
+        "similarity": 0.796
+      },
+      {
+        "id": "sensor.txt#1",
+        "source": "sensor.txt",
+        "text": "Sensor maintenance reference \u2014 synthetic training document, not an equipment manual. A sensor complaint should record the instrument tag, equipment identifier, observed reading, expected reading if known, and time of occurrence. Report whether readings are intermittent, frozen, missing, or inconsistent. Note any recent maintenance or process changes without assuming that these caused the fault. A maintenance supervisor reviews the report and assigns qualified personnel to investigate. Calibration records include the instrument tag, calibration date, technician, reference device identification, and recorded",
+        "similarity": 0.6913
+      }
+    ],
+    "supported": true,
+    "answer": "For a motor temperature complaint, the reference log should record the observed temperature, the location where the measurement was taken, the operating load (if available), and whether the incident resulted in a warning or a shutdown.",
+    "sources": [
+      "motor.txt#2"
+    ]
+  },
+  {
+    "question": "What information should be recorded when a pump leak is reported?",
+    "retrieved_chunks": [
+      {
+        "id": "pump.txt#1",
+        "source": "pump.txt",
+        "text": "Pump maintenance reference \u2014 synthetic training document, not an equipment manual. For a pump leak complaint, record the equipment ID, visible location of the leak, observed fluid if known, time of observation, and whether normal operation was affected. Do not identify a specific seal or component as the cause without an authorized inspection. Unusual sound, vibration, and reduced flow can also be reported using the same incident form. The pump incident register also stores the assigned supervisor, report status, and",
+        "similarity": 0.8341
+      },
+      {
+        "id": "pump.txt#2",
+        "source": "pump.txt",
+        "text": "same incident form. The pump incident register also stores the assigned supervisor, report status, and any subsequent findings supplied by qualified maintenance staff. A leak involving an unknown or potentially hazardous fluid is reported using the site emergency procedure. This reference contains no pump model specifications, pressure limits, disassembly instructions, or operating decisions.",
+        "similarity": 0.8132
+      },
+      {
+        "id": "motor.txt#2",
+        "source": "motor.txt",
+        "text": "under the site's approved procedures. For a motor temperature complaint, the reference log includes the observed temperature, measurement location, operating load if available, and whether a warning or shutdown occurred. The supervisor compares the observations with the approved manufacturer specifications. The reference does not specify allowable temperature, operating thresholds, lubrication intervals, or repair instructions. A burning smell, smoke, or damaged electrical components must be reported immediately through the site's emergency and maintenance reporting channels.",
+        "similarity": 0.6835
+      }
+    ],
+    "supported": true,
+    "answer": "When reporting a pump leak, you should record the equipment ID, the visible location of the leak, the observed fluid (if known), the time of observation, and whether the leak affected normal operation.",
+    "sources": [
+      "pump.txt#1"
+    ]
+  },
+  {
+    "question": "What information is included in sensor calibration records?",
+    "retrieved_chunks": [
+      {
+        "id": "sensor.txt#1",
+        "source": "sensor.txt",
+        "text": "Sensor maintenance reference \u2014 synthetic training document, not an equipment manual. A sensor complaint should record the instrument tag, equipment identifier, observed reading, expected reading if known, and time of occurrence. Report whether readings are intermittent, frozen, missing, or inconsistent. Note any recent maintenance or process changes without assuming that these caused the fault. A maintenance supervisor reviews the report and assigns qualified personnel to investigate. Calibration records include the instrument tag, calibration date, technician, reference device identification, and recorded",
+        "similarity": 0.7841
+      },
+      {
+        "id": "sensor.txt#2",
+        "source": "sensor.txt",
+        "text": "investigate. Calibration records include the instrument tag, calibration date, technician, reference device identification, and recorded result. The approved instrument procedure determines acceptance criteria and intervals. A reading discrepancy alone does not establish that the sensor is faulty. Do not change settings or bypass alarms based on this training document. No model-specific settings, tolerances, or calibration steps are provided.",
+        "similarity": 0.7841
+      },
+      {
+        "id": "motor.txt#2",
+        "source": "motor.txt",
+        "text": "under the site's approved procedures. For a motor temperature complaint, the reference log includes the observed temperature, measurement location, operating load if available, and whether a warning or shutdown occurred. The supervisor compares the observations with the approved manufacturer specifications. The reference does not specify allowable temperature, operating thresholds, lubrication intervals, or repair instructions. A burning smell, smoke, or damaged electrical components must be reported immediately through the site's emergency and maintenance reporting channels.",
+        "similarity": 0.6564
+      }
+    ],
+    "supported": true,
+    "answer": "Calibration records include the instrument tag, calibration date, the technician, the reference device identification, and the recorded result.",
+    "sources": [
+      "sensor.txt#1",
+      "sensor.txt#2"
+    ]
+  },
+  {
+    "question": "What is the maximum operating pressure of pump model ABC?",
+    "retrieved_chunks": [
+      {
+        "id": "pump.txt#2",
+        "source": "pump.txt",
+        "text": "same incident form. The pump incident register also stores the assigned supervisor, report status, and any subsequent findings supplied by qualified maintenance staff. A leak involving an unknown or potentially hazardous fluid is reported using the site emergency procedure. This reference contains no pump model specifications, pressure limits, disassembly instructions, or operating decisions.",
+        "similarity": 0.6697
+      },
+      {
+        "id": "pump.txt#1",
+        "source": "pump.txt",
+        "text": "Pump maintenance reference \u2014 synthetic training document, not an equipment manual. For a pump leak complaint, record the equipment ID, visible location of the leak, observed fluid if known, time of observation, and whether normal operation was affected. Do not identify a specific seal or component as the cause without an authorized inspection. Unusual sound, vibration, and reduced flow can also be reported using the same incident form. The pump incident register also stores the assigned supervisor, report status, and",
+        "similarity": 0.6308
+      },
+      {
+        "id": "sensor.txt#2",
+        "source": "sensor.txt",
+        "text": "investigate. Calibration records include the instrument tag, calibration date, technician, reference device identification, and recorded result. The approved instrument procedure determines acceptance criteria and intervals. A reading discrepancy alone does not establish that the sensor is faulty. Do not change settings or bypass alarms based on this training document. No model-specific settings, tolerances, or calibration steps are provided.",
+        "similarity": 0.5978
+      }
+    ],
+    "supported": false,
+    "answer": "I do not have enough information in the maintenance documents to answer that question.",
+    "sources": []
+  }
+]

@@ -1,0 +1,43 @@
+﻿.\.venv\Scripts\python.exe : test_embedding_order_and_normalization 
+(tests.test_llm.ClientTests.test_embedding_order_and_normalization) ... ok
+At line:1 char:1
++ .\.venv\Scripts\python.exe -m unittest discover -v 2>&1 | Out-File -F ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_embedding_...ization) ... ok:String) [], RemoteEx 
+   ception
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_invalid_embedding (tests.test_llm.ClientTests.test_invalid_embedding) ... ok
+test_json_schema_passed_to_api (tests.test_llm.ClientTests.test_json_schema_passed_to_api) ... ok
+test_refusal (tests.test_llm.ClientTests.test_refusal) ... ok
+test_all_categories_and_priorities 
+(tests.test_task1.MaintenanceTests.test_all_categories_and_priorities) ... ok
+test_database_constraints (tests.test_task1.MaintenanceTests.test_database_constraints) ... ok
+test_invalid_complaint (tests.test_task1.MaintenanceTests.test_invalid_complaint) ... ok
+test_invalid_model_outputs_not_stored 
+(tests.test_task1.MaintenanceTests.test_invalid_model_outputs_not_stored) ... ok
+test_model_failure_not_stored (tests.test_task1.MaintenanceTests.test_model_failure_not_stored) ... 
+ok
+test_sql_injection_is_stored_as_text 
+(tests.test_task1.MaintenanceTests.test_sql_injection_is_stored_as_text) ... ok
+test_structured_output_and_persistence 
+(tests.test_task1.MaintenanceTests.test_structured_output_and_persistence) ... ok
+test_retrieve_and_reuse_vector_index 
+(tests.test_task4.ChromaIntegrationTests.test_retrieve_and_reuse_vector_index) ... ok
+test_chunk_overlap_and_no_duplicate_tail 
+(tests.test_task4.DocumentTests.test_chunk_overlap_and_no_duplicate_tail) ... ok
+test_invalid_or_empty_directory (tests.test_task4.DocumentTests.test_invalid_or_empty_directory) 
+... ok
+test_sample_document_corpus (tests.test_task4.DocumentTests.test_sample_document_corpus) ... ok
+test_empty_retrieval (tests.test_task4.RAGTests.test_empty_retrieval) ... ok
+test_fake_source_rejected (tests.test_task4.RAGTests.test_fake_source_rejected) ... ok
+test_invalid_schema_and_question (tests.test_task4.RAGTests.test_invalid_schema_and_question) ... ok
+test_low_similarity_skips_llm (tests.test_task4.RAGTests.test_low_similarity_skips_llm) ... ok
+test_model_abstention (tests.test_task4.RAGTests.test_model_abstention) ... ok
+test_retrieved_text_and_source_visible 
+(tests.test_task4.RAGTests.test_retrieved_text_and_source_visible) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 2.048s
+
+OK
